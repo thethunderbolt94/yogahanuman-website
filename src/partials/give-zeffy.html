@@ -1,0 +1,58 @@
+    <div class="givecard givecard--zeffy" id="monthly" data-bar-rest>
+      <svg class="diya" viewBox="0 0 120 120" aria-hidden="true">
+        <defs><radialGradient id="diya-glow"><stop offset="0" stop-color="#f3b61f" stop-opacity=".6"/><stop offset="1" stop-color="#f3b61f" stop-opacity="0"/></radialGradient></defs>
+        <circle class="diya__glow" cx="60" cy="44" r="58" fill="url(#diya-glow)"/>
+        <g class="diya__lamp"><g class="diya__flame">
+          <path d="M60 10c12 16 18 27 18 38a18 18 0 0 1-36 0c0-11 6-22 18-38z" fill="#f3b61f"/>
+          <path d="M60 33c6 8 9 14 9 20a9 9 0 0 1-18 0c0-6 3-12 9-20z" fill="#fff3c4"/>
+        </g></g>
+        <path d="M60 60v12" stroke="#3a0810" stroke-width="3" stroke-linecap="round"/>
+        <path d="M12 72h96c0 21-21 35-48 35S12 93 12 72z" fill="#c79a3a"/>
+        <path d="M22 84c8 9 22 14 38 14s30-5 38-14" fill="none" stroke="#8a6420" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+        <path d="M12 72h96" stroke="#f6dc8e" stroke-width="3.5" stroke-linecap="round"/>
+      </svg>
+
+      <div class="givecard__part">
+        <h3 class="givecard__title">Give every month</h3>
+        <div class="givecard__form">
+          <div data-zeffy-embed data-form-url="{{zeffy_monthly_embed}}"></div>
+          <div class="givecard__fallback" data-zeffy-embed-fallback hidden><iframe title="Donation form powered by Zeffy" data-zeffy-embed-src="https://www.zeffy.com{{zeffy_monthly_embed}}" allowpaymentrequest allowtransparency="true"></iframe></div>
+        </div>
+        <p class="givecard__alt">If the form does not appear, <a class="link" href="{{zeffy_monthly}}" target="_blank" rel="noopener">open it on Zeffy<span class="sr-only"> (opens in a new tab)</span></a>.</p>
+      </div>
+
+      <div class="givecard__part givecard__once">
+        <span class="anchor" id="once" aria-hidden="true"></span>
+        <h3 class="givecard__title">Give once</h3>
+{{#zeffy_once}}
+        <a class="btn btn--maroon btn--lg givecard__go" href="{{zeffy_once}}" target="_blank" rel="noopener">Give Once on Zeffy<span class="sr-only"> (opens in a new tab)</span></a>
+        <p class="givecard__next">You choose your amount on Zeffy, the temple's giving page.</p>
+        <p class="or">or by Interac e-Transfer</p>
+{{/zeffy_once}}
+        <ol class="steps">
+          <li>
+            <span class="steps__t">Copy the temple's e-Transfer address</span>
+            <div class="copyrow">
+              <span class="copyrow__v">{{etransfer_temple_soft}}</span>
+              <button class="copybtn" type="button" data-copy="{{etransfer_temple}}">Copy</button>
+            </div>
+          </li>
+          <li><span class="steps__t">Open your bank's app and send an Interac e-Transfer to that address</span><span class="steps__hint">Any amount.</span></li>
+          <li><span class="steps__t">In the message, write your name and what the gift is for</span></li>
+        </ol>
+      </div>
+
+      <div class="givecard__foot">
+        <p class="givecard__trust"><span class="rating__stars" aria-hidden="true">★★★★★</span> <span>Rated 5.0 on Google across 1,424 reviews (December 2026)</span></p>
+        <p class="givecard__fine">Sri Yoga Hanuman Cultural Society is a registered charity.<span class="givecard__zeffy"> Zeffy does not charge the temple a fee. At checkout it asks for a tip for Zeffy itself, and you can change that tip to any amount or to nothing.</span></p>
+        <details class="after">
+          <summary>After you give</summary>
+          <ul>
+            <li>Zeffy emails a tax receipt after a gift by card. For a receipt for an e-Transfer, or any question about your gift, write to <a class="link" href="mailto:{{email}}?subject=My%20gift%20to%20the%20temple">{{email}}</a>.</li>
+            <li>To change or stop a monthly gift, write to the same address.</li>
+            <li>Festival news is shared on the temple's <a class="link" href="{{whatsapp}}" target="_blank" rel="noopener">WhatsApp channel<span class="sr-only"> (opens in a new tab)</span></a>.</li>
+          </ul>
+        </details>
+      </div>
+    </div>
+<script src="{{root}}assets/js/zeffy.js" defer></script>

@@ -1,0 +1,145 @@
+title: Give and the temple expansion | Sri Yoga Hanuman Temple
+description: Give monthly or once to Sri Yoga Hanuman Temple in Surrey, BC, by card, Interac e-Transfer or cheque, or support the building of a permanent temple.
+slug: donate
+nav: donate
+bodyclass: page-donate
+og: card
+js: zeffy
+
+<section class="field field--green givepage">
+  <div class="wrap give give--page">
+    <div class="give__head">
+      <p class="crumb"><a href="{{root}}">Home</a> / Give</p>
+      <h1 class="display display--lg">Give to the temple</h1>
+      <p class="lede">The priest, the rent, the flowers and the prasadam are all paid for by devotees.</p>
+    </div>
+{{include give-card}}
+    <div class="give__why" data-reveal>
+    <ul class="sustain" id="sustain">
+      <li>
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6c4 5 6 8 6 12a6 6 0 0 1-12 0c0-4 2-7 6-12z"/><path d="M8 28h32c0 8-7 14-16 14S8 36 8 28z"/><path d="M14 28c2-3 5-4 10-4s8 1 10 4"/></svg>
+        <div><b>The priest</b><span>Harsha, the temple's archaka, serves as priest for the temple's poojas and services.</span></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 42h36"/><path d="M10 42V24l14-12 14 12v18"/><path d="M24 6v6"/><path d="M19 42V30a5 5 0 0 1 10 0v12"/></svg>
+        <div><b>The rent</b><span>The temple is in a rented unit and the rent is high. You can pay for a full month of rent, or part of one.</span></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="5"/><path d="M24 19c-3-5-3-9 0-13 3 4 3 8 0 13zM24 29c-3 5-3 9 0 13 3-4 3-8 0-13zM19 24c-5-3-9-3-13 0 4 3 8 3 13 0zM29 24c5-3 9-3 13 0-4 3-8 3-13 0z"/></svg>
+        <div><b>Prasadam and flowers</b><span>Groceries, fruit, prasadam and a fresh pushpa mala for the deities every week.</span></div>
+      </li>
+    </ul>
+    <p class="give__also">Giving for the new temple building? <a class="link" href="#expansion">See the plan and the donor levels</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="field field--cream" id="expansion">
+  <div class="wrap">
+    <div class="split split--top">
+      <div class="split__text">
+        <p class="kicker">The temple expansion program</p>
+        <h2 class="display display--lg">A permanent home for Hanuman</h2>
+        <div class="prose">
+          <p class="lede">Sri Yoga Hanuman Temple needs to grow, and soon. It is in a rented unit, and the rent is high.</p>
+          <p>The space is very limited for our large murtis and is not enough to perform all the rituals. There is no facility for annadanam or for a yagam. To welcome devotees properly, the temple needs larger premises of its own.</p>
+          <p>The society has secured a property in Langley, BC, for the new temple, and the mortgage is in progress. The expansion has three phases and is expected to cost $11&nbsp;million in all.</p>
+        </div>
+{{include phases}}
+      </div>
+      <div class="split__media">
+        <blockquote class="pull">With the divine grace of Sri Yoga Hanuman, many of our devotees have succeeded and owned comfortable homes and the time has come for us to provide a shelter to mighty Hanuman.<cite>From the temple's expansion appeal</cite></blockquote>
+        <figure class="frame" style="aspect-ratio: 975/675; margin-top: 2rem">{{photo all-deities w=975 sizes="(min-width: 54rem) 38vw, 92vw"}}</figure>
+      </div>
+    </div>
+
+    <div class="mortgage" id="mortgage">
+      <div class="mortgage__text">
+        <h3 class="display display--md">Help with the mortgage, every month</h3>
+        <p class="prose">The land in Langley is secured, and its $3&nbsp;million mortgage is in progress. A monthly gift here helps the society meet the mortgage payments and builds toward the new temple. You can also give once.</p>
+        <p class="prose">Choose an amount and pay by card on Zeffy. You will receive a tax receipt.</p>
+      </div>
+      <div class="mortgage__form">
+        <div data-zeffy-embed data-form-url="{{zeffy_mortgage_embed}}"></div>
+        <div class="mortgage__fallback" data-zeffy-embed-fallback hidden><iframe title="Donation form powered by Zeffy" data-zeffy-embed-src="https://www.zeffy.com{{zeffy_mortgage_embed}}" allowpaymentrequest allowtransparency="true"></iframe></div>
+        <p class="mortgage__alt">If the form does not appear, <a class="link" href="{{zeffy_mortgage}}" target="_blank" rel="noopener">open it on Zeffy<span class="sr-only"> (opens in a new tab)</span></a>.</p>
+      </div>
+    </div>
+
+    <div class="coinhead">
+      <h3 class="display display--md">The Sri Maha Lakshmi Coin Program</h3>
+      <p class="prose">Every devotee who contributes to the expansion receives an energized coin of Sri Maha Lakshmi. These are the four giving levels the society has set.</p>
+    </div>
+{{include tiers}}
+    <p class="small" style="margin-top: 1.2rem; max-width: 46em">Tax credit figures are the temple's estimates. Please ask your accountant about your own.</p>
+
+    <div class="ways">
+{{#zeffy_once}}
+      <div class="way">
+        <h3 class="display display--sm">Give by card</h3>
+        <p>Give by card on Zeffy and enter the amount you wish to give.</p>
+        <a class="btn btn--maroon" href="{{zeffy_once}}" target="_blank" rel="noopener">Give to the expansion on Zeffy<span class="sr-only"> (opens in a new tab)</span></a>
+      </div>
+{{/zeffy_once}}
+      <div class="way">
+        <h3 class="display display--sm">Give by Interac e-Transfer</h3>
+        <div class="copyrow">
+          <span class="copyrow__k">Send your expansion gift to</span>
+          <span class="copyrow__v">{{etransfer_expansion}}</span>
+          <button class="copybtn" type="button" data-copy="{{etransfer_expansion}}">Copy</button>
+        </div>
+      </div>
+      <div class="way">
+        <h3 class="display display--sm">Give by cheque</h3>
+        <p>Make it payable to <b>Sri Yoga Hanuman Cultural Society</b>. Call the temple on <a class="link" href="tel:{{tel}}">{{phone}}</a> to arrange it.</p>
+      </div>
+      <div class="way">
+        <h3 class="display display--sm">Pledge, or give in instalments</h3>
+        <p>You can give all at once, spread your gift over instalments, or pledge now and give later. Call or write to the society to arrange it.</p>
+        <p><a class="link" href="tel:{{tel}}">{{phone}}</a><br><a class="link" href="mailto:{{email}}?subject=Temple%20expansion%20pledge">{{email}}</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="field field--sandal" id="questions">
+  <div class="wrap faqwrap">
+    <div class="field__head">
+      <h2 class="display display--lg">Before you give</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Which e-Transfer address should I use?</summary>
+        <p>Send every e-Transfer to <b>{{etransfer_temple}}</b>: monthly and one-time gifts, the temple expansion, priest welfare, the rent, or prasadam and flowers. Add a note saying what the gift is for.</p>
+      </details>
+      <details>
+        <summary>Can I get a tax credit for my gift?</summary>
+        <p>Sri Yoga Hanuman Cultural Society is a registered charity, and you may be able to get a significant amount back as a tax credit. Your accountant can tell you what applies to you. For questions about your gift, write to <a class="link" href="mailto:{{email}}?subject=Donation%20receipt">{{email}}</a>.</p>
+      </details>
+      <details>
+        <summary>What is Zeffy, and does it take a cut?</summary>
+        <p>Zeffy is the website the temple uses for card gifts. Zeffy says it charges charities no fees and pays the card costs itself. At checkout it asks you for a tip for Zeffy. You can change that tip to any amount or to nothing.</p>
+      </details>
+      <details>
+        <summary>Can I sponsor something specific?</summary>
+        <p>Yes. Devotees sponsor priest welfare, a full or partial month of the rent, and the week's groceries, fruit, prasadam and pushpa mala. Say what you would like to sponsor in your e-Transfer note, or call the temple on <a class="link" href="tel:{{tel}}">{{phone}}</a>.</p>
+      </details>
+      <details>
+        <summary>Who can I talk to about a larger gift?</summary>
+        <p>Call <a class="link" href="tel:{{tel}}">{{phone}}</a> or write to <a class="link" href="mailto:{{email}}?subject=Temple%20expansion">{{email}}</a> and ask to speak with the committee.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="field field--maroon closing field--last">
+  <div class="wrap">
+    <p class="shloka deva" lang="sa">ॐ श्री हनुमते नमः</p>
+    <h2 class="display display--lg">Thank you for keeping the lamp lit</h2>
+    <p class="lede">If you can give every month, it helps the temple most.</p>
+    <div class="btn-row">
+      <a class="btn btn--turmeric btn--lg" href="#monthly">Give Monthly</a>
+      <a class="btn btn--line btn--lg" href="{{root}}#visit">Visit the temple</a>
+    </div>
+  </div>
+</section>

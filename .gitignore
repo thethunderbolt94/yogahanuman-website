@@ -1,0 +1,15 @@
+# This repository is public, and the working folder also holds private notes and original photos.
+# So everything is ignored unless it is listed here: only what builds and tests the site.
+/*
+!/.github/
+!/.gitignore
+!/README.md
+!/build.py
+!/assets/
+!/src/
+!/tests/
+!/tools/
+/tools/*
+!/tools/seva-requests.gs
+__pycache__/
+.DS_Store
